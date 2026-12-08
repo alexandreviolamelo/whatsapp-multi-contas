@@ -2,6 +2,10 @@
 
 Tenha várias contas do WhatsApp conectadas em uma única janela, no Mac, no Windows e no Linux.
 
+![Ilustração: contas de negócios, atendimento, vendas, pessoal e família na barra lateral](contas-multi-visao-geral.png)
+
+*Ilustração com dados fictícios: contas de negócios e pessoais em uma só janela.*
+
 ## Baixar e instalar
 
 Os arquivos de instalação ficam na página de [Releases](https://github.com/alexandreviolamelo/whatsapp-multi-contas/releases).
