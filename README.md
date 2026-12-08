@@ -6,6 +6,10 @@ Tenha várias contas do WhatsApp conectadas em uma única janela, no Mac, no Win
 
 *Ilustração com dados fictícios: contas de negócios e pessoais em uma só janela.*
 
+![Ilustração: troca da conta de negócios para a conta pessoal com um clique](troca-contas.png)
+
+*Ilustração com dados fictícios: troca entre a conta de negócios e a pessoal.*
+
 ## Baixar e instalar
 
 Os arquivos de instalação ficam na página de [Releases](https://github.com/alexandreviolamelo/whatsapp-multi-contas/releases).
