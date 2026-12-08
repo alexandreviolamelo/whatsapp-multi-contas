@@ -40,4 +40,4 @@ Desenvolvido por **Alexandre Viola**.
 Portfólio: [www.alexandreviola.com.br](https://www.alexandreviola.com.br)
 
 ## Licença
-Uso pessoal e não comercial, sem modificação ou redistribuição. Uso comercial exige autorização escrita do autor. Veja o arquivo [LICENSE](LICENSE). Esta é uma licença própria, não é uma licença de código aberto aprovada pela OSI.
+Gratuito para qualquer uso, inclusive profissional e em empresas. Não pode ser vendido nem modificado e redistribuído. Veja o arquivo [LICENSE](LICENSE).
