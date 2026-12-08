@@ -14,10 +14,13 @@ Os arquivos de instalação ficam na página de [Releases](https://github.com/al
    Isso é necessário porque o app ainda não é notarizado pela Apple.
 
 ### Windows
-Instalador ainda não disponível nesta página. Previsto para a próxima versão.
+1. Baixe o `WhatsAppMulti-Windows-Setup.exe` da última versão.
+2. Execute o instalador. Como o app ainda não tem assinatura digital, o Windows pode mostrar um aviso do SmartScreen: clique em **Mais informações** e depois em **Executar assim mesmo**.
 
 ### Linux
-Versão ainda não disponível nesta página. Previsto para a próxima versão.
+1. Baixe o `WhatsAppMulti-Linux.AppImage` da última versão.
+2. Torne o arquivo executável: `chmod +x WhatsAppMulti-Linux.AppImage`.
+3. Execute com duplo clique ou com `./WhatsAppMulti-Linux.AppImage`.
 
 ## Como usar
 - Adicione uma conta pelo botão **+** da barra lateral e escaneie o QR Code com o celular.
@@ -37,4 +40,4 @@ Desenvolvido por **Alexandre Viola**.
 Portfólio: [www.alexandreviola.com.br](https://www.alexandreviola.com.br)
 
 ## Licença
-A definir pelo autor.
+Uso pessoal e não comercial, sem modificação ou redistribuição. Uso comercial exige autorização escrita do autor. Veja o arquivo [LICENSE](LICENSE). Esta é uma licença própria, não é uma licença de código aberto aprovada pela OSI.
