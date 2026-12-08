@@ -1,1 +1,40 @@
-# whatsapp-multi-contas
+# WhatsApp Multi Contas
+
+Tenha várias contas do WhatsApp conectadas em uma única janela, no Mac, no Windows e no Linux.
+
+## Baixar e instalar
+
+Os arquivos de instalação ficam na página de [Releases](https://github.com/alexandreviolamelo/whatsapp-multi-contas/releases).
+
+### macOS
+1. Baixe o `WhatsAppMulti-Mac.zip` da última versão.
+2. Descompacte o arquivo (duplo clique).
+3. Arraste o `WhatsAppMulti.app` para a pasta **Applications**.
+4. Na primeira abertura, clique com o botão direito no app, escolha **Abrir** e confirme.
+   Isso é necessário porque o app ainda não é notarizado pela Apple.
+
+### Windows
+Instalador ainda não disponível nesta página. Previsto para a próxima versão.
+
+### Linux
+Versão ainda não disponível nesta página. Previsto para a próxima versão.
+
+## Como usar
+- Adicione uma conta pelo botão **+** da barra lateral e escaneie o QR Code com o celular.
+- Alterne entre as contas clicando na barra lateral.
+- Clique com o botão direito em uma conta para renomear, silenciar ou remover.
+- Os arquivos baixados ficam em uma pasta por conta dentro de **Downloads**, como `Downloads/Pessoal WhatsApp/`.
+
+## Privacidade
+- Os logins ficam salvos somente no seu computador.
+- O app não envia dados para servidores de terceiros.
+
+## Aviso
+Projeto independente, sem vínculo com a WhatsApp Inc. ou com a Meta. Use por sua conta e risco.
+
+## Autor
+Desenvolvido por **Alexandre Viola**.
+Portfólio: [www.alexandreviola.com.br](https://www.alexandreviola.com.br)
+
+## Licença
+A definir pelo autor.
