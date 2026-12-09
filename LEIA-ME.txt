@@ -1,0 +1,31 @@
+WHATSAPP MULTICONTAS - INSTALAÇÃO
+
+Arquivos desta pasta
+- WhatsAppMulti-Mac.zip: aplicativo para Mac (já compilado e assinado localmente).
+- WhatsAppMulti-Windows-codigo.zip: código-fonte para Windows (o instalador .exe é gerado no próprio Windows).
+
+MAC
+1. Descompacte WhatsAppMulti-Mac.zip (duplo clique).
+2. Arraste WhatsAppMulti.app para a pasta Applications.
+3. Na primeira vez, clique com o botão direito no app e escolha "Abrir", depois confirme "Abrir".
+   (O app não é notarizado pela Apple, por isso o macOS pede essa confirmação.)
+4. Suas contas e logins continuam salvos. Não é preciso ler o QR code de novo se a sessão ainda estiver válida.
+
+WINDOWS
+1. Instale o Node.js (versão LTS) em https://nodejs.org.
+2. Descompacte WhatsAppMulti-Windows-codigo.zip.
+3. Abra o Prompt de Comando ou o PowerShell dentro da pasta whatsapp-multi-windows e rode:
+     npm install
+     npm run build:win
+4. O instalador será criado em whatsapp-multi-windows\build\ (arquivo whatsapp-multi-setup-*.exe).
+5. Execute o instalador. As contas são guardadas no perfil do usuário do Windows.
+
+PASTA DE DOWNLOADS
+Cada conta salva os arquivos em uma pasta própria dentro de Downloads, com o nome da conta:
+  Downloads/DECOPA WhatsApp/
+  Downloads/Pessoal WhatsApp/
+Essa pasta é criada automaticamente no primeiro download da conta.
+
+OBSERVAÇÃO
+Para não ocupar espaço com download automático de mídia, desligue a opção dentro do WhatsApp Web de cada conta:
+Configurações > Armazenamento e dados > Download automático de mídia.
