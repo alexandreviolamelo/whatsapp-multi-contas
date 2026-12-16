@@ -10,6 +10,11 @@ Tenha várias contas do WhatsApp conectadas em uma única janela, no Mac, no Win
 
 *Ilustração com dados fictícios: troca entre a conta de negócios e a pessoal.*
 
+## Novidades da versão 1.0.1
+- Todas as contas ficam sempre conectadas, mesmo fora da tela.
+- Trocar de conta é instantâneo: a conta não carrega de novo.
+- As notificações de todas as contas chegam, inclusive das que não estão na tela (exceto contas silenciadas).
+
 ## Baixar e instalar
 
 Os arquivos de instalação ficam na página de [Releases](https://github.com/alexandreviolamelo/whatsapp-multi-contas/releases).
@@ -22,11 +27,12 @@ Os arquivos de instalação ficam na página de [Releases](https://github.com/al
    Isso é necessário porque o app ainda não é notarizado pela Apple.
 
 ### Windows
-1. Baixe o `WhatsAppMulti-Windows-Setup.exe` da última versão.
-2. Execute o instalador. Como o app ainda não tem assinatura digital, o Windows pode mostrar um aviso do SmartScreen: clique em **Mais informações** e depois em **Executar assim mesmo**.
+1. Baixe o `WhatsAppMulti-Windows-Portatil.zip` da última versão.
+2. Descompacte o arquivo numa pasta, por exemplo `Documentos\WhatsApp Multi`.
+3. Abra o `WhatsApp Multi.exe`. Como o app ainda não tem assinatura digital, o Windows pode mostrar um aviso do SmartScreen: clique em **Mais informações** e depois em **Executar assim mesmo**.
 
 ### Linux
-1. Baixe o `WhatsAppMulti-Linux.AppImage` da última versão.
+1. Baixe o `WhatsAppMulti-Linux.AppImage` da versão 1.0.0 (a versão 1.0.1 para Linux ainda não foi gerada).
 2. Torne o arquivo executável: `chmod +x WhatsAppMulti-Linux.AppImage`.
 3. Execute com duplo clique ou com `./WhatsAppMulti-Linux.AppImage`.
 

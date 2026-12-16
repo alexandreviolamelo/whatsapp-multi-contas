@@ -1,8 +1,15 @@
 WHATSAPP MULTICONTAS - INSTALAÇÃO
 
-Arquivos desta pasta
+Arquivos desta pasta (versão de 16/12/2026)
 - WhatsAppMulti-Mac.zip: aplicativo para Mac (já compilado e assinado localmente).
-- WhatsAppMulti-Windows-codigo.zip: código-fonte para Windows (o instalador .exe é gerado no próprio Windows).
+- WhatsAppMulti-Windows-Portatil.zip: versão para Windows pronta para usar, sem instalador.
+- WhatsAppMulti-Windows-codigo.zip: código-fonte para Windows, para gerar o instalador .exe no próprio Windows.
+- versao-anterior/: arquivos da versão de 08/12, guardados só como cópia. Não use: eles ainda têm o erro corrigido abaixo.
+
+O QUE MUDOU NESTA VERSÃO
+- Todas as contas são carregadas ao abrir o app e ficam sempre conectadas.
+- Trocar de conta é instantâneo: a conta não carrega de novo.
+- As notificações de todas as contas chegam, mesmo das que não estão na tela (exceto contas silenciadas).
 
 MAC
 1. Descompacte WhatsAppMulti-Mac.zip (duplo clique).
@@ -11,7 +18,11 @@ MAC
    (O app não é notarizado pela Apple, por isso o macOS pede essa confirmação.)
 4. Suas contas e logins continuam salvos. Não é preciso ler o QR code de novo se a sessão ainda estiver válida.
 
-WINDOWS
+WINDOWS (versão portátil, mais simples)
+1. Descompacte WhatsAppMulti-Windows-Portatil.zip numa pasta (por exemplo, Documentos\WhatsApp Multi).
+2. Abra o arquivo "WhatsApp Multi.exe" dentro dela. Se o Windows avisar sobre app desconhecido, clique em "Mais informações" e depois em "Executar assim mesmo".
+
+WINDOWS (gerar o instalador .exe)
 1. Instale o Node.js (versão LTS) em https://nodejs.org.
 2. Descompacte WhatsAppMulti-Windows-codigo.zip.
 3. Abra o Prompt de Comando ou o PowerShell dentro da pasta whatsapp-multi-windows e rode:
